@@ -1,35 +1,43 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap");
 @import "tailwindcss";
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
 
 @theme {
-  --color-belibang-black: #121212;
-  --color-belibang-grey: #A0A0A0;
-  --color-belibang-light-grey: #D0D0D0;
-  --color-belibang-dark-grey: #414141;
-  --color-belibang-darker-grey: #1E1E1E;
-  --font-poppins: 'Poppins', sans-serif;
+    --color-belibang-black: #121212;
+    --color-belibang-grey: #a0a0a0;
+    --color-belibang-light-grey: #d0d0d0;
+    --color-belibang-dark-grey: #414141;
+    --color-belibang-darker-grey: #1e1e1e;
+    --font-poppins: "Poppins", sans-serif;
 }
 
 @keyframes slide {
-  0%   { transform: translateX(0%); }
-  100% { transform: translateX(-100%); }
+    0% {
+        transform: translateX(0%);
+    }
+    100% {
+        transform: translateX(-100%);
+    }
 }
 
 @keyframes slideToR {
-  0%   { transform: translateX(-100%); }
-  100% { transform: translateX(0%); }
+    0% {
+        transform: translateX(-100%);
+    }
+    100% {
+        transform: translateX(0%);
+    }
 }
 
 body {
-  font-family: var(--font-poppins);
-  background-color: #121212;
-  color: white;
-  margin: 0;
+    font-family: var(--font-poppins);
+    background-color: #121212;
+    color: white;
+    margin: 0;
 }
 
 .animate-slide {
-  animation: slide 50s linear infinite;
+    animation: slide 50s linear infinite;
 }
 .animate-slide-r {
-  animation: slideToR 50s linear infinite;
+    animation: slideToR 50s linear infinite;
 }
