@@ -1,15 +1,6 @@
-import { createBrowserRouter } from 'react-router-dom';
-import RootLayout from '../components/core/RootLayout';
-import HomePage from '../features/home';
+import { createFileRoute } from '@tanstack/react-router';
+import HomePage from '@features/home';
 
-const router = createBrowserRouter([
-  {
-    element: <RootLayout />,
-    children: [
-      { path: '/', element: <HomePage /> },
-      // Future routes: /products, /products/:slug, /login, /signup, etc.
-    ],
-  },
-]);
-
-export default router;
+export const Route = createFileRoute('/')({
+  component: HomePage,
+});
